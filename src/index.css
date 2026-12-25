@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --color-socialx-blue: #1877F2;
+  --color-socialx-blue-dark: #1463CC;
+  --color-socialx-blue-soft: #EAF2FE;
+  --color-socialx-canvas: #F4F7FB;
+  --color-socialx-ink: #0F172A;
+  --color-socialx-muted: #52627A;
+  --color-socialx-border: #E2E9F3;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-socialx-canvas);
+    color: var(--color-socialx-ink);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
