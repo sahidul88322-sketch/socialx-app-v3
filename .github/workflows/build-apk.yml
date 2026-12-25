@@ -34,7 +34,7 @@ jobs:
         uses: actions/setup-java@v4
         with:
           distribution: "temurin"
-          java-version: "17"
+          java-version: "21"
 
       - name: Build APK
         working-directory: android
@@ -45,3 +45,4 @@ jobs:
         with:
           name: SocialX-debug-apk
           path: android/app/build/outputs/apk/debug/app-debug.apk
+
